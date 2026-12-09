@@ -201,8 +201,8 @@ server {
 
 | Параметр | Значение |
 |---|---|
-| Docker Engine | 29.10.0 из официального репозитория `download.docker.com` (пакеты `docker-ce`, `docker-ce-cli`, `containerd.io`, `docker-buildx-plugin`, `docker-compose-plugin`); `docker.io` не используется |
-| Compose | плагин `docker compose` v5.8.0 |
+| Docker Engine | 29.10.1 из официального репозитория `download.docker.com` (пакеты `docker-ce`, `docker-ce-cli`, `containerd.io`, `docker-buildx-plugin`, `docker-compose-plugin`); `docker.io` не используется |
+| Compose | плагин `docker compose` v5.8.1 |
 | Участники группы `docker` | `devops` (имеет право sudo; группа `docker` равнозначна root) |
 | DNS контейнеров | `/etc/docker/daemon.json`: `{"dns": ["1.1.1.1", "8.8.8.8"]}` (особенность стенда: резолвер WSL недоступен из сетей Docker) |
 | Проект | `~/app` на сервере (доставка: `rsync -avz --delete --exclude=.env app/ devops:app/`) |
