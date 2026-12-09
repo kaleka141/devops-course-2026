@@ -140,6 +140,6 @@ sudo ufw logging medium
 
 | Снимок | Момент создания | Файл |
 |---|---|---|
-| `01-clean-install` | 2026-12-09 20:40, после установки ОС | `C:\WSL-snapshots\klimenko\01-clean-install.tar` |
-| `02-keys-configured` | 2026-12-09 20:41, после настройки ключевого входа | `C:\WSL-snapshots\klimenko\02-keys-configured.tar` |
-| `03-ssh-hardened` | 2026-12-09 20:42, после усиления SSH | `C:\WSL-snapshots\klimenko\03-ssh-hardened.tar` |
+| `01-clean-install` | 2026-12-09 20:46, после установки ОС | `C:\WSL-snapshots\klimenko\01-clean-install.tar` |
+| `02-keys-configured` | 2026-12-09 20:47, после настройки ключевого входа | `C:\WSL-snapshots\klimenko\02-keys-configured.tar` |
+| `03-ssh-hardened` | 2026-12-09 20:47, после усиления SSH | `C:\WSL-snapshots\klimenko\03-ssh-hardened.tar` |
