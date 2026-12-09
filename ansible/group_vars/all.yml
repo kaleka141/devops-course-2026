@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/kaleka141/devops-ci-app-pr10"
+app_tag: "801afded5fe2238d24aa615be98eaadca50b4af9"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
